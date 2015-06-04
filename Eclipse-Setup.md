@@ -6,7 +6,7 @@
 2. In Git Bash
   * `cd /c/dev/code`
   * `git clone git@github.com:ryankane/ExampleMavenProject.git`
-  * 'cd ExampleMavenProject'
+  * `cd ExampleMavenProject`
   * `git checkout -b test`
  
 3. In Windows Command Line
